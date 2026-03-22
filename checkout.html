@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protech | Checkout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+       <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Protech</a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="catalog.html" class="nav-item">Catalog</a>
+                <a href="bestseller.html" class="nav-item">Bestsellers</a>
+                <a href="sale.html" class="nav-item">Sale</a>
+            </nav>
+            <div class="nav-icons">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search...">
+                    <button id="search-trigger"><i class="fas fa-search"></i></button>
+                </div>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i> Cart <span id="cart-count">0</span>
+                    <a href="login.html"><i class="fas fa-user-circle"></i> Log in</a>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="checkout-page container">
+        <div class="checkout-grid">
+            
+            <section class="checkout-form">
+                <h1 class="page-title">Checkout</h1>
+
+                <div class="checkout-section">
+                    <h3>Contact info</h3>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Name</label>
+                            <input type="text" value="Jason Whitmore">
+                        </div>
+                        <div class="input-group">
+                            <label>Phone</label>
+                            <input type="text" value="+1 (513) 555-0184">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-section">
+                    <div class="section-header">
+                        <h3>Delivery address</h3>
+                        <a href="#" class="add-new">+ Add new</a>
+                    </div>
+                    <div class="address-grid">
+                        <div class="address-card">
+                            <i class="fas fa-building icon"></i>
+                            <div>
+                                <h4>OFFICE</h4>
+                                <p>1234 Maple Street<br>Springfield, IL 62704</p>
+                            </div>
+                        </div>
+                        <div class="address-card active">
+                            <i class="fas fa-home icon"></i>
+                            <div>
+                                <h4>HOME</h4>
+                                <p>4285 Maple Grove Lane,<br>Brooksville, OH 45306</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-section">
+                    <div class="section-header">
+                        <h3>Payment method</h3>
+                        <a href="#" class="add-new">+ Add new</a>
+                    </div>
+                    <div class="payment-grid">
+                        <div class="payment-card active">
+                            <i class="fab fa-cc-mastercard card-brand"></i>
+                            <p>Mastercard</p>
+                            <span class="card-num">•••• 5678</span>
+                        </div>
+                        <div class="payment-card">
+                            <i class="fab fa-paypal card-brand"></i>
+                            <p>PayPal</p>
+                            <span class="card-num">•••• 914T</span>
+                        </div>
+                        <div class="payment-card">
+                            <i class="fab fa-bitcoin card-brand"></i>
+                            <p>Bitcoin</p>
+                            <span class="card-num">•••• 914T</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="order-summary-wrapper">
+    <div class="summary-card">
+        <div class="summary-header">
+            <h3>Order summary</h3>
+            <p class="summary-meta" id="summary-meta">0 ITEMS • 0 KG</p> 
+        </div>
+
+        <div class="summary-items" id="summary-items">
+            </div>
+
+        <div class="summary-footer">
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subtotal-amount">$0.00</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span class="highlight-yellow">FREE</span>
+            </div>
+            <hr class="summary-divider">
+            <div class="summary-row total-row">
+                <span>TOTAL</span>
+                <span id="final-checkout-total">$0.00</span>
+            </div>
+            
+            <button class="btn-confirm" onclick="processOrder()">Confirm payment</button>
+        </div>
+    </div>
+</aside>
+
+        </div>
+    </main>
+    <footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <a href="index.html" class="logo">Protech</a>
+            <p>Providing the next generation of premium tech and lifestyle products.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h4>Shop</h4>
+            <ul>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="bestsellers.html">Bestsellers</a></li>
+                <li><a href="#">Sale</a></li>
+                <li><a href="#">New Arrivals</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Shipping Policy</a></li>
+                <li><a href="#">Returns & Exchanges</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-newsletter">
+            <h4>Stay Updated</h4>
+            <p>Subscribe to get special offers and first look at new arrivals.</p>
+            <div class="subscribe-form">
+                <input type="email" placeholder="Email address">
+                <button type="button"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom container">
+        <p>&copy; 2026 Protech Edition. All rights reserved.</p>
+        <div class="payment-methods">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-apple-pay"></i>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

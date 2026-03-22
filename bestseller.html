@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protech | Bestsellers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Protech</a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="catalog.html" class="nav-item">Catalog</a>
+                <a href="bestseller.html" class="nav-item">Bestsellers</a>
+                <a href="sale.html" class="nav-item">Sale</a>
+            </nav>
+            <div class="nav-icons">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search...">
+                    <button id="search-trigger"><i class="fas fa-search"></i></button>
+                </div>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i> Cart <span id="cart-count">0</span>
+                    <a href="login.html"><i class="fas fa-user-circle"></i> Log in</a>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="bestsellers-hero">
+            <h1>Top Rated Gear</h1>
+            <p>The products our community loves the most, delivered with peak performance.</p>
+        </section>
+
+        <section class="large-product-grid">
+            <div class="product-card large">
+                <div class="product-img large-view">
+                    <img src="images/walle.png" alt="AirPods Max">
+                </div>
+                <div class="product-info">
+                    <p class="brand">APPLE</p>
+                    <h2 class="product-title">AirPods Max</h2>
+                    <p class="description">High-fidelity audio. Active Noise Cancellation with Transparency mode.</p>
+                    <div class="price-row">
+                        <span class="price">$799.00</span>
+                    </div>
+                    <button class="btn-add-cart big-btn">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card large">
+                <div class="product-img large-view">
+                    <img src="images/16pro.png" alt="iPhone 16 Pro">
+                </div>
+                <div class="product-info">
+                    <p class="brand">APPLE</p>
+                    <h2 class="product-title">iPhone 16 Pro 128GB</h2>
+                    <p class="description">The ultimate iPhone. Featuring the A18 Pro chip and a stunning titanium design.</p>
+                    <div class="price-row">
+                        <span class="price">$1130.00</span>
+                    </div>
+                    <button class="btn-add-cart big-btn">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <a href="index.html" class="logo">Protech</a>
+            <p>Providing the next generation of premium tech and lifestyle products.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h4>Shop</h4>
+            <ul>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="bestsellers.html">Bestsellers</a></li>
+                <li><a href="#">Sale</a></li>
+                <li><a href="#">New Arrivals</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Shipping Policy</a></li>
+                <li><a href="#">Returns & Exchanges</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-newsletter">
+            <h4>Stay Updated</h4>
+            <p>Subscribe to get special offers and first look at new arrivals.</p>
+            <div class="subscribe-form">
+                <input type="email" placeholder="Email address">
+                <button type="button"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom container">
+        <p>&copy; 2026 Protech Edition. All rights reserved.</p>
+        <div class="payment-methods">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-apple-pay"></i>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

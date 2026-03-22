@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protech | Catalog</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Protech</a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="catalog.html" class="nav-item">Catalog</a>
+                <a href="bestseller.html" class="nav-item">Bestsellers</a>
+                <a href="sale.html" class="nav-item">Sale</a>
+            </nav>
+            <div class="nav-icons">
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search...">
+                    <button id="search-trigger"><i class="fas fa-search"></i></button>
+                </div>
+                <a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i> Cart <span id="cart-count">0</span>
+                    <a href="login.html"><i class="fas fa-user-circle"></i> Log in</a>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="catalog-page container">
+        <aside class="sidebar">
+            <button class="reset-btn-pill" id="reset-filters"><i class="fas fa-times-circle"></i> Reset filters</button>
+            
+            <div class="filter-group">
+                <div class="filter-header">
+                    <span>PRICE</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <div class="filter-header">
+                    <span>BRAND</span>
+                    <i class="fas fa-chevron-up"></i>
+                </div>
+                
+                <div class="brand-checkbox-list">
+                    <label class="brand-item">
+                        <input type="checkbox" value="APPLE" class="brand-filter">
+                        <span class="custom-box"></span> Apple
+                    </label>
+                    <label class="brand-item">
+                        <input type="checkbox" value="SMEG" class="brand-filter">
+                        <span class="custom-box"></span> SMEG
+                    </label>
+                    <label class="brand-item">
+                        <input type="checkbox" value="LG" class="brand-filter">
+                        <span class="custom-box"></span> LG
+                    </label>
+                </div>
+                <button class="show-more">Show more</button>
+            </div>
+        </aside>
+
+        <section class="catalog-content">
+            <div class="catalog-top-nav">
+                <div class="category-menu">
+                    <a href="#" class="cat-link active">All items</a>
+                    <a href="#" class="cat-link">Smartphones</a>
+                    <a href="#" class="cat-link">Kitchen</a>
+                    <a href="#" class="cat-link">Game Console</a>
+                </div>
+                <button class="sort-btn"> <i class="fas fa-bars-staggered"></i> Top rated</button>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+                <!-- JS will inject products here -->
+            </div>
+        </section>
+    </main>
+     <footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <a href="index.html" class="logo">Protech</a>
+            <p>Providing the next generation of premium tech and lifestyle products.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h4>Shop</h4>
+            <ul>
+                <li><a href="catalog.html">Catalog</a></li>
+                <li><a href="bestsellers.html">Bestsellers</a></li>
+                <li><a href="#">Sale</a></li>
+                <li><a href="#">New Arrivals</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-links">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">Shipping Policy</a></li>
+                <li><a href="#">Returns & Exchanges</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-newsletter">
+            <h4>Stay Updated</h4>
+            <p>Subscribe to get special offers and first look at new arrivals.</p>
+            <div class="subscribe-form">
+                <input type="email" placeholder="Email address">
+                <button type="button"><i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom container">
+        <p>&copy; 2026 Protech Edition. All rights reserved.</p>
+        <div class="payment-methods">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-apple-pay"></i>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
